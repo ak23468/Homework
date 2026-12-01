@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Hotel Feedback Form">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Feedback Form</title>
+</head>
+<body>
+    <header>
+        <h1>Hotel Feedback Form</h1>
+        <p>Thank you for staying with us. Please provide feedback on your recent stay.</p>
+        <nav>
+            <ul>
+                <li><a href="">About us</a></li>
+                <li><a href="">Official Site</a></li>
+                <li><a href="">Test</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form action="submit_feedback.php" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div>
+                    <label id="name-label" for="name">Name:</label>
+                    <input 
+                    type="text" 
+                    id="name" 
+                    name="name" 
+                    placeholder="Enter your name" 
+                    required/>
+                </div>
+
+                <div>
+                    <label id="email-label" for="email">Email:</label>
+                    <input 
+                    required
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="abc@xyz.com"/>
+                </div>
+                
+                <div>
+                    <label id="age-label" for="age">Age (Optional):</label>
+                    <input
+                    type="number"
+                    placeholder="Enter your age"
+                    id="age"
+                    name="age"
+                    min="18"
+                    max="120"/>
+                </div>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Was this your first time at our hotel?</legend>
+                <input type="radio" id="yes" name="first_time" value="yes" required/>
+                <label id="yes-label" for="yes">Yes</label>
+
+                <input type="radio" id="no" name="first_time" value="no" required/>
+                <label id="no-label" for="no">No</label>
+            </fieldset>
+            
+
+            <fieldset>
+                <legend>Why did you choose to stay at our hotel?<span>(Check all that apply)</span></legend>
+                <div>
+                    <input type="checkbox" id="ads" name="reason" value="social-media-ads"/>
+                    <label id="ads-label" for="ads">Social Media Ads</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="pr" name="reason" value="personal-recommendation">
+                    <label id="pr-label" for="pr">Personal Recommendation</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="lc" name="reason" value="location">
+                    <label id="lc-label" for="lc">Location</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="reputation" name="reason" value="reputation">
+                    <label id="reputation-label" for="reputation">Reputation</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="price" name="reason" value="price">
+                    <label id="price-label" for="price">Price</label>
+                </div>  
+            </fieldset>
+
+            <fieldset>
+                <legend>Ratings</legend>
+                <div>
+                    <label for="service">How was the service?</label>
+                    <select required id="service" name="service">
+                        <option disabled selected value="">Please select a rating</option>
+                        <option value="poor">Poor</option>
+                        <option value="satisfactory">Satisfactory</option>
+                        <option value="good">Good</option>
+                        <option value="very-good">Very Good</option>
+                        <option value="excellent">Excellent</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="food">How was the food?</label>
+                    <select required id="food" name="food">
+                        <option disabled selected value="">Please select a rating</option>
+                        <option value="poor">Poor</option>
+                        <option value="satisfactory">Satisfactory</option>
+                        <option value="good">Good</option>
+                        <option value="very-good">Very Good</option>
+                        <option value="excellent">Excellent</option>
+                    </select>
+                </div>
+            </fieldset>
+            
+            
+            <div>
+                <label for="other-comments">Other Comments?</label>
+                <textarea 
+                id="other-comments"
+                rows="5"
+                cols="30"
+                name="other-comments"
+                ></textarea>
+            </div>
+          
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer>
+        <address>
+            <p>Contact Us:</p>
+            Email:<a href="mailto:abc@xyz">abc@xyz</a><br/>
+            Telephone:<a href="tel:+886987654321">0987-654-321</a>
+        </address>
+        <p>&copy; 2023 Hotel Feedback Form. All rights reserved.</p>
+    </footer>
+</body>
+</html>
